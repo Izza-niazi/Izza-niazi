@@ -1,9 +1,9 @@
 {
   "username": "Izza-niazi",
-  "generated_at": "2026-11-30",
+  "generated_at": "2026-12-02",
   "range": {
     "from": "2025-11-30",
-    "to": "2026-11-30"
+    "to": "2026-12-02"
   },
   "days": [
     {
@@ -1833,14 +1833,24 @@
     },
     {
       "date": "2026-11-30",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-01",
+      "count": 2,
+      "level": 1
+    },
+    {
+      "date": "2026-12-02",
       "count": 0,
       "level": 0
     }
   ],
   "stats": {
-    "total": 1111,
-    "current_streak": 139,
-    "longest_streak": 139,
+    "total": 1114,
+    "current_streak": 141,
+    "longest_streak": 141,
     "best_day": {
       "date": "2026-07-28",
       "count": 59
@@ -1858,7 +1868,8 @@
       "2026-08": 184,
       "2026-09": 166,
       "2026-10": 50,
-      "2026-11": 71
+      "2026-11": 72,
+      "2026-12": 2
     }
   }
 }
